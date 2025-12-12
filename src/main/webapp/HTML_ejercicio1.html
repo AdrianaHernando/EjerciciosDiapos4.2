@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML_Ejercicio1_HolaMundo</title>
+<link rel="stylesheet" type="text/css" href="estilo.css">
+<script language="JavaScript" src="codigoMio.js">
+<!-- function alerta(){alert("Hola Mundo!");}
+	function cambiarColor(){document.getElementById("lista1").style="color:green;";}
+	var i=0;
+	function cambiarImagen(){
+		i++;
+		if(i%2==0)
+			i1.style.display="inline";
+		else
+			i1.style.display="none";
+	} --> 
+</script>
+</head>
+
+<body>
+<header>
+<h1> Hola Mundo </h1>
+</header>
+
+<section>
+<table style= "width: 75%">
+	<tr>
+		<td bgcolor="red"> Casilla 11 </td>
+		<td> Casilla 12 </td>
+		<td> Casilla 13 </td>
+	</tr>
+	<tr>
+		<td> Casilla 21 </td>
+		<td> Casilla 22 </td>
+		<td> Casilla 23 </td>
+	</tr>
+</table>
+
+<!-- LISTA DESORDENADA --> 
+<ul id="lista1" type="square" onMouseOver="cambiarColor();" > <li> elemento1 </li> <li> elemento2 </li> </ul>
+
+<aside>
+	<img id="i1" src="logoUPM.png" width="30%" align="right">
+</aside>
+
+<div>Púlsame para mostrar una alerta: 
+	<input type="button" value="Pincha" onClick="alerta();"> <br/> </div>
+
+<div>Púlsame para ocultar/mostrar la imagen: 
+	<input type="button" value="Pincha" onClick="cambiarImagen();"> <br/> </div>
+		
+
+<nav> <a href="https://www.upm.es/"> Enlace a la web de la UPM </a> </nav>
+</section>
+</body>
+</html>

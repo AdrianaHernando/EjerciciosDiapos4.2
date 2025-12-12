@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+table {background:pink;}
+
+@media screen and (min-width: 480px){
+h1{color: #7F1734;}
+}
+
+@media screen and (max-width: 480px){
+	h1{display: none;}
+}
